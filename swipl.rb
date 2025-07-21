@@ -1,8 +1,8 @@
 class Swipl < Formula
   desc "ISO/Edinburgh-style Prolog interpreter (devel version)"
   homepage "http://www.swi-prolog.org/"
-  url "http://www.swi-prolog.org/download/devel/src/swipl-9.3.24.tar.gz"
-  sha256 "c1d570c30564a4b8db4d4bbf467c5c6c0da82664ec9ea09cd6f0415df1f505d5"
+  url "http://www.swi-prolog.org/download/devel/src/swipl-9.3.25.tar.gz"
+  sha256 "ed10b77ff4508c5dbc1f16861e0aad8b706484beda913881adfccf73cd8e1754"
   license "BSD-2-Clause"
   head "https://github.com/SWI-Prolog/swipl-devel.git"
 
