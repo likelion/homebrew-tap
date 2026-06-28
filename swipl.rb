@@ -21,6 +21,7 @@ class Swipl < Formula
   depends_on "openssl@3"
   depends_on "pcre2"
   depends_on "readline"
+  depends_on "sdl3_image"
   depends_on "unixodbc" => :optional
 
   uses_from_macos "libedit"
